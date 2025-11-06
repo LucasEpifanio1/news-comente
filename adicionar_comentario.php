@@ -2,7 +2,7 @@
 session_start();
 $usuario = $_SESSION['usuario'] ?? null;
 if (!$usuario) {
-    header("Location: login.php");
+    header("Loogin.php");
     exit;
 }
 
